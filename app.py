@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 
-st.title("Churn baby Churn")
+st.title("Churn Baby Churn")
 df=pd.read_csv("Telco_customer_churn.csv")
 
 #add in a filter
